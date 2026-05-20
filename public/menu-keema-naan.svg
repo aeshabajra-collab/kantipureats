@@ -1,0 +1,22 @@
+<svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="560" rx="40" fill="url(#bg)"/>
+  <ellipse cx="399" cy="432" rx="220" ry="56" fill="#7D3B2B" fill-opacity="0.14"/>
+  <ellipse cx="399" cy="366" rx="236" ry="86" fill="#E9DFCF"/>
+  <path d="M223 352C223 286 302 228 399 228C496 228 575 286 575 352C575 418 496 476 399 476C302 476 223 418 223 352Z" fill="#E8B96C"/>
+  <path d="M248 352C248 304 311 264 399 264C487 264 550 304 550 352C550 400 487 440 399 440C311 440 248 400 248 352Z" fill="#F3D7A6"/>
+  <path d="M311 311C336 289 370 276 400 276C430 276 464 289 489 311C470 341 437 366 400 366C363 366 330 341 311 311Z" fill="#924128"/>
+  <circle cx="352" cy="319" r="8" fill="#D58B43"/>
+  <circle cx="382" cy="303" r="7" fill="#D58B43"/>
+  <circle cx="431" cy="310" r="8" fill="#D58B43"/>
+  <circle cx="454" cy="329" r="7" fill="#D58B43"/>
+  <circle cx="394" cy="333" r="6" fill="#4A8C3A"/>
+  <circle cx="420" cy="342" r="6" fill="#4A8C3A"/>
+  <ellipse cx="320" cy="390" rx="18" ry="10" fill="#C98E48"/>
+  <ellipse cx="486" cy="379" rx="24" ry="12" fill="#C98E48"/>
+  <defs>
+    <linearGradient id="bg" x1="69" y1="48" x2="735" y2="523" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7EC"/>
+      <stop offset="1" stop-color="#FFD1B1"/>
+    </linearGradient>
+  </defs>
+</svg>
