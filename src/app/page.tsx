@@ -211,7 +211,7 @@ function SecondaryButton({
 export default function Home() {
   return (
     <main className="overflow-x-hidden">
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-[rgba(20,10,8,0.78)] backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-white/10 bg-[rgba(20,10,8,0.92)] backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
           <a href="#top" className="flex items-center gap-3">
             <div className="overflow-hidden rounded-2xl border border-white/12 bg-white shadow-[0_10px_24px_rgba(0,0,0,0.18)]">
@@ -259,17 +259,21 @@ export default function Home() {
 
       <section
         id="top"
-        className="relative isolate overflow-hidden bg-[radial-gradient(circle_at_top_left,rgba(255,146,88,0.36),transparent_28%),radial-gradient(circle_at_top_right,rgba(255,208,147,0.22),transparent_30%),linear-gradient(180deg,#1e0f0b_0%,#2a140f_32%,#4b2114_60%,#fdf5ec_60.1%,#fff8f0_100%)]"
+        className="relative isolate overflow-hidden bg-[#1b0d09]"
       >
-        <div className="absolute inset-0 bg-[linear-gradient(130deg,rgba(0,0,0,0.18),transparent_48%)]" />
-        <div className="mx-auto grid max-w-7xl gap-12 px-4 pb-20 pt-12 sm:px-6 lg:grid-cols-[1.02fr_0.98fr] lg:px-8 lg:pb-28 lg:pt-18">
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(196,72,25,0.42),rgba(28,11,7,0.86)_38%,rgba(14,7,5,0.98)_100%)]" />
+        <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(180deg,transparent,#fff8ef)]" />
+        <div className="mx-auto grid min-h-[calc(100svh-88px)] max-w-7xl items-center gap-12 px-4 pb-24 pt-12 sm:px-6 lg:grid-cols-[0.98fr_1.02fr] lg:px-8 lg:pb-32 lg:pt-16">
           <div className="relative z-10 space-y-8">
             <SectionLabel>Signature dishes with real appetite appeal</SectionLabel>
             <div className="space-y-5">
-              <h1 className="max-w-3xl text-balance font-display text-5xl font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl xl:text-7xl">
-                Food that looks irresistible, feels local, and makes ordering easier.
+              <h1 className="max-w-3xl text-balance font-display text-5xl font-semibold leading-[1.04] text-white sm:text-6xl xl:text-7xl">
+                Kantipur Eats
               </h1>
-              <p className="max-w-2xl text-lg leading-8 text-white/76 sm:text-xl">
+              <p className="max-w-2xl text-2xl font-semibold leading-8 text-[#ffd8a9] sm:text-3xl">
+                Naan, biryani, tandoori chicken, pizza momo, and local fast-food cravings made easy to order.
+              </p>
+              <p className="max-w-2xl text-lg leading-8 text-white/82 sm:text-xl">
                 Kantipur Eats brings together naan, keema naan, biryani, tandoori
                 chicken, pizza momo, and fast local favorites in a warmer, more
                 premium food brand experience built to convert hungry customers.
@@ -287,7 +291,7 @@ export default function Home() {
               {trustSignals.map((item) => (
                 <span
                   key={item}
-                  className="rounded-full border border-white/14 bg-white/8 px-4 py-2 text-sm font-medium text-white/84 backdrop-blur"
+                  className="rounded-full border border-white/16 bg-black/24 px-4 py-2 text-sm font-semibold text-white shadow-sm backdrop-blur"
                 >
                   {item}
                 </span>
@@ -298,12 +302,12 @@ export default function Home() {
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="rounded-[1.7rem] border border-white/10 bg-white/8 p-5 shadow-[0_12px_34px_rgba(0,0,0,0.12)] backdrop-blur"
+                  className="rounded-2xl border border-white/14 bg-black/30 p-5 shadow-[0_12px_34px_rgba(0,0,0,0.22)] backdrop-blur"
                 >
-                  <p className="font-display text-3xl font-semibold text-[#ffd8a9]">
+                  <p className="font-display text-3xl font-semibold text-[var(--saffron)]">
                     {stat.value}
                   </p>
-                  <p className="mt-2 text-sm leading-6 text-white/68">{stat.label}</p>
+                  <p className="mt-2 text-sm leading-6 text-white/86">{stat.label}</p>
                 </div>
               ))}
             </div>
@@ -311,7 +315,7 @@ export default function Home() {
 
           <div className="relative z-10">
             <div className="grid gap-4 sm:grid-cols-[1.15fr_0.85fr]">
-              <div className="overflow-hidden rounded-[2rem] border border-white/12 bg-white/8 shadow-[0_28px_80px_rgba(0,0,0,0.18)]">
+              <div className="overflow-hidden rounded-2xl border border-white/12 bg-white/8 shadow-[0_28px_80px_rgba(0,0,0,0.24)]">
                 <div className="relative aspect-[4/5]">
                   <Image
                     src="/food-tandoori.jpg"
@@ -337,7 +341,7 @@ export default function Home() {
               </div>
 
               <div className="grid gap-4">
-                <div className="overflow-hidden rounded-[1.7rem] border border-white/12 bg-white/8 shadow-[0_20px_50px_rgba(0,0,0,0.16)]">
+                <div className="overflow-hidden rounded-2xl border border-white/12 bg-white/8 shadow-[0_20px_50px_rgba(0,0,0,0.18)]">
                   <div className="relative aspect-[4/3]">
                     <Image
                       src="/food-pizza-momo.jpg"
@@ -348,7 +352,7 @@ export default function Home() {
                     />
                   </div>
                 </div>
-                <div className="overflow-hidden rounded-[1.7rem] border border-white/12 bg-white/8 p-5 shadow-[0_20px_50px_rgba(0,0,0,0.16)]">
+                <div className="overflow-hidden rounded-2xl border border-white/12 bg-black/28 p-5 shadow-[0_20px_50px_rgba(0,0,0,0.18)] backdrop-blur">
                   <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#ffd8a9]">
                     Best visual hooks
                   </p>
@@ -357,7 +361,7 @@ export default function Home() {
                       (item) => (
                         <div
                           key={item}
-                          className="rounded-2xl border border-white/10 bg-black/12 px-4 py-3 text-sm font-semibold text-white/86"
+                          className="rounded-xl border border-white/10 bg-white/8 px-4 py-3 text-sm font-semibold text-white"
                         >
                           {item}
                         </div>
@@ -389,7 +393,7 @@ export default function Home() {
             {reasons.map((reason) => (
               <div
                 key={reason.title}
-                className="rounded-[1.75rem] border border-[var(--border)] bg-white p-6 shadow-[0_18px_38px_rgba(89,41,23,0.08)]"
+                className="rounded-2xl border border-[var(--border)] bg-white p-6 shadow-[0_18px_38px_rgba(89,41,23,0.08)]"
               >
                 <h3 className="font-display text-2xl font-semibold text-[var(--foreground)]">
                   {reason.title}
@@ -416,7 +420,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="rounded-[1.6rem] border border-[var(--border)] bg-white px-5 py-4 shadow-sm">
+            <div className="rounded-2xl border border-[var(--border)] bg-white px-5 py-4 shadow-sm">
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--accent-deep)]">
                 Best first-order route
               </p>
@@ -430,7 +434,7 @@ export default function Home() {
             {signatureDishes.map((dish) => (
               <article
                 key={dish.name}
-                className="group overflow-hidden rounded-[2rem] border border-[var(--border)] bg-white shadow-[0_24px_50px_rgba(89,41,23,0.08)]"
+                className="group overflow-hidden rounded-2xl border border-[var(--border)] bg-white shadow-[0_24px_50px_rgba(89,41,23,0.08)]"
               >
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <Image
@@ -461,11 +465,11 @@ export default function Home() {
                   <p className="leading-7 text-[var(--muted)]">{dish.description}</p>
 
                   <div className="grid grid-cols-2 gap-3 text-sm">
-                    <div className="rounded-2xl bg-[var(--surface-soft)] px-4 py-3">
+                    <div className="rounded-xl bg-[var(--surface-soft)] px-4 py-3">
                       <p className="font-semibold text-[var(--foreground)]">Making time</p>
                       <p className="mt-1 text-[var(--muted)]">{dish.prepTime}</p>
                     </div>
-                    <div className="rounded-2xl bg-[var(--surface-soft)] px-4 py-3">
+                    <div className="rounded-xl bg-[var(--surface-soft)] px-4 py-3">
                       <p className="font-semibold text-[var(--foreground)]">Flavor note</p>
                       <p className="mt-1 text-[var(--muted)]">{dish.flavor}</p>
                     </div>
@@ -476,7 +480,7 @@ export default function Home() {
           </div>
 
           <div className="mt-9 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
-            <div className="rounded-[2rem] border border-[var(--border)] bg-[#24120e] p-7 text-white shadow-[0_24px_60px_rgba(40,16,10,0.22)]">
+            <div className="rounded-2xl border border-[var(--border)] bg-[#24120e] p-7 text-white shadow-[0_24px_60px_rgba(40,16,10,0.22)]">
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#ffd7a8]">
                 Menu structure that feels easier to buy from
               </p>
@@ -484,7 +488,7 @@ export default function Home() {
                 {menuCategories.map((category) => (
                   <div
                     key={category.title}
-                    className="rounded-[1.5rem] border border-white/10 bg-white/6 p-5"
+                    className="rounded-xl border border-white/10 bg-white/6 p-5"
                   >
                     <h3 className="font-display text-2xl font-semibold text-white">
                       {category.title}
@@ -501,7 +505,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="rounded-[2rem] border border-[var(--border)] bg-white p-7 shadow-[0_18px_40px_rgba(89,41,23,0.08)]">
+            <div className="rounded-2xl border border-[var(--border)] bg-white p-7 shadow-[0_18px_40px_rgba(89,41,23,0.08)]">
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent-deep)]">
                 Quick bite add-ons
               </p>
@@ -510,7 +514,7 @@ export default function Home() {
                   (item) => (
                     <div
                       key={item}
-                      className="rounded-2xl border border-[var(--border)] bg-[var(--surface-soft)] px-4 py-4 font-semibold text-[var(--foreground)]"
+                      className="rounded-xl border border-[var(--border)] bg-[var(--surface-soft)] px-4 py-4 font-semibold text-[var(--foreground)]"
                     >
                       {item}
                     </div>
@@ -552,7 +556,7 @@ export default function Home() {
             {visitMoments.map((moment) => (
               <div
                 key={moment.title}
-                className="rounded-[1.75rem] border border-[var(--border)] bg-white p-6 shadow-[0_18px_40px_rgba(89,41,23,0.07)]"
+                className="rounded-2xl border border-[var(--border)] bg-white p-6 shadow-[0_18px_40px_rgba(89,41,23,0.07)]"
               >
                 <h3 className="font-display text-2xl font-semibold text-[var(--foreground)]">
                   {moment.title}
@@ -589,7 +593,7 @@ export default function Home() {
                 ].map((item) => (
                   <div
                     key={item}
-                    className="rounded-[1.5rem] border border-white/10 bg-white/6 px-4 py-4 text-sm font-semibold text-white/82"
+                    className="rounded-xl border border-white/10 bg-white/6 px-4 py-4 text-sm font-semibold text-white/88"
                   >
                     {item}
                   </div>
@@ -601,13 +605,13 @@ export default function Home() {
               {testimonials.map((item) => (
                 <div
                   key={item.quote}
-                  className="rounded-[1.75rem] border border-white/10 bg-white/6 p-6 shadow-[0_18px_38px_rgba(0,0,0,0.14)]"
+                  className="rounded-2xl border border-white/10 bg-white/6 p-6 shadow-[0_18px_38px_rgba(0,0,0,0.14)]"
                 >
                   <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#ffd7a8]">
                     {item.tag}
                   </p>
                   <p className="mt-4 font-display text-2xl font-semibold text-white">
-                    “{item.quote}”
+                    &quot;{item.quote}&quot;
                   </p>
                 </div>
               ))}
@@ -627,7 +631,7 @@ export default function Home() {
               The final section is designed to keep confidence high right before the
               customer decides whether to message, visit, or order.
             </p>
-            <div className="rounded-[1.8rem] border border-[var(--border)] bg-[linear-gradient(135deg,#fbe0c0_0%,#fff5e7_100%)] p-6 shadow-sm">
+            <div className="rounded-2xl border border-[var(--border)] bg-[linear-gradient(135deg,#fbe0c0_0%,#fff5e7_100%)] p-6 shadow-sm">
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent-deep)]">
                 Final nudge
               </p>
@@ -641,7 +645,7 @@ export default function Home() {
             {faqItems.map((item) => (
               <details
                 key={item.question}
-                className="group rounded-[1.6rem] border border-[var(--border)] bg-white p-5 shadow-sm"
+                className="group rounded-2xl border border-[var(--border)] bg-white p-5 shadow-sm"
               >
                 <summary className="flex cursor-pointer items-center justify-between gap-4 font-display text-2xl font-semibold text-[var(--foreground)]">
                   <span>{item.question}</span>
@@ -656,7 +660,7 @@ export default function Home() {
 
       <section className="pb-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="overflow-hidden rounded-[2.4rem] border border-[var(--border)] bg-[linear-gradient(135deg,#26120d_0%,#4b2315_45%,#c44d1f_100%)] p-8 text-white shadow-[0_28px_70px_rgba(58,24,14,0.25)] lg:p-10">
+          <div className="overflow-hidden rounded-2xl border border-[var(--border)] bg-[linear-gradient(135deg,#26120d_0%,#4b2315_45%,#c44d1f_100%)] p-8 text-white shadow-[0_28px_70px_rgba(58,24,14,0.25)] lg:p-10">
             <div className="grid gap-8 lg:grid-cols-[1.06fr_0.94fr] lg:items-center">
               <div>
                 <SectionLabel>Ready to order?</SectionLabel>
@@ -670,7 +674,7 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="rounded-[2rem] border border-white/12 bg-white/10 p-6 backdrop-blur">
+              <div className="rounded-2xl border border-white/12 bg-white/10 p-6 backdrop-blur">
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#ffd7a8]">
                   Primary actions
                 </p>
